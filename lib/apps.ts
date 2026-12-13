@@ -202,3 +202,21 @@ export const APPS: App[] = [
 ]
 
 export const CATEGORIES = ['Life', 'Money', 'Work'] as const
+
+// 終了したサービス（/apps の下部に名前と説明だけを表示。件数には含めない）
+export type EndedService = { name: string; desc: string }
+
+export const ENDED_SERVICES: EndedService[] = [
+  {
+    name: '積文庫（TSUMIBUNKO）',
+    desc: '持っているゲームを登録して、未クリアの本数と積みゲーの総額を確認できるWebアプリ。お気に入りの3本を選んで共有する機能もあります。',
+  },
+  {
+    name: '法律書類ジェネレーター',
+    desc: '契約書や内容証明などの法律文書のひな形を、入力した内容からAIが作成するWebサービス。',
+  },
+  {
+    name: 'bizproof',
+    desc: '日本語のビジネス文書を、敬語・文法・トーンの面からAIが校正するWebサービス。APIとブログ埋め込み用のウィジェットも備えています。',
+  },
+]

@@ -1,7 +1,7 @@
 'use client'
 import React, { useState } from 'react'
 import Link from 'next/link'
-import { APPS, CAT_COLORS, type AppCategory } from '@/lib/apps'
+import { APPS, CAT_COLORS, ENDED_SERVICES, type AppCategory } from '@/lib/apps'
 
 type FilterKey = 'all' | AppCategory
 
@@ -121,6 +121,19 @@ export default function AppsPage() {
             )
           })}
         </div>
+      </section>
+
+      {/* ENDED SERVICES */}
+      <section id="ended-services" className="max-w-[1200px] mx-auto px-6 pb-24">
+        <h2 className="text-[20px] font-extrabold tracking-[-0.02em] mb-4">終了したサービス</h2>
+        <ul className="flex flex-col border border-[#EBEBEB] rounded-[20px] overflow-hidden">
+          {ENDED_SERVICES.map(service => (
+            <li key={service.name} className="py-5 px-5 md:px-6 border-b border-[#EBEBEB] last:border-0">
+              <h3 className="text-[16px] font-bold">{service.name}</h3>
+              <p className="mt-2 text-[14px] leading-[1.75] text-[#444444] max-w-[620px]">{service.desc}</p>
+            </li>
+          ))}
+        </ul>
       </section>
 
     </div>
