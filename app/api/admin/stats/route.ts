@@ -7,14 +7,17 @@ async function getUserCount(supabaseUrl: string | undefined, serviceKey: string 
   if (!supabaseUrl || !serviceKey) return null
   try {
     const authUrl = `${supabaseUrl}/auth/v1/admin/users?per_page=1000&page=1`
+    const headers: Record<string, string> = { 'apikey': serviceKey }
+    // 新形式（sb_ で始まる）キーは JWT ではないので Authorization には付けない
+    if (!serviceKey.startsWith('sb_')) headers['Authorization'] = `Bearer ${serviceKey}`
     const res = await fetch(authUrl, {
-      headers: {
-        'apikey': serviceKey,
-        'Authorization': `Bearer ${serviceKey}`,
-      },
+      headers,
       cache: 'no-store',
     })
-    if (!res.ok) return null
+    if (!res.ok) {
+      console.error(`getUserCount failed: status ${res.status}`)
+      return null
+    }
     const data = await res.json()
     return Array.isArray(data.users) ? data.users.length : null
   } catch {
