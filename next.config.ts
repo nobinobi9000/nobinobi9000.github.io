@@ -31,6 +31,8 @@ const config: NextConfig = {
       { source: '/japan-stock-screener.html', destination: '/stock-screener', permanent: true },
       // kabu-signal は公開前・終息予定のため非公開（再公開時は本行と lib/apps.ts・sitemap.ts を戻す。_hub/TODO.md #27）
       { source: '/kabu-signal', destination: '/kabu-note', permanent: false },
+      // 法律書類ジェネレーター（legalgen）は終了。アプリ一覧へ
+      { source: '/legalgen', destination: '/apps', permanent: true },
       // サービスURL（スラッシュあり・サブパス）→ screener.nobi-labo.com
       { source: '/japan-stock-screener/', destination: 'https://screener.nobi-labo.com', permanent: false },
       { source: '/japan-stock-screener/:path+', destination: 'https://screener.nobi-labo.com/:path+', permanent: false },

@@ -188,17 +188,6 @@ export const APPS: App[] = [
     catColor: '#6D28D9',
   },
   {
-    name: '法律書類ジェネレーター',
-    desc: '契約書・内容証明をAIが瞬時に生成。登録不要・無料3回。',
-    tags: ['無料3回', '登録不要', 'AI生成'],
-    ctaUrl: 'https://legal.nobi-labo.com',
-    detailUrl: '/legalgen',
-    category: 'Work',
-    screenshot: '/screenshots/legalgen.svg',
-    tint: '#F5F1FC',
-    catColor: '#6D28D9',
-  },
-  {
     name: 'AccoDeck',
     desc: '複数のアフィリエイト・ECサイトのアカウントを、ログイン状態を保持したまま切り替えられるデスクトップアプリ。',
     story: 'A8.net・SUZURI・Amazonアソシエイトなど、アフィリエイト用のアカウントを複数運用していると、ブラウザで切り替えるたびにログインし直しになるのが地味に手間だった。アカウントごとに完全に独立したセッションを持たせて、切り替えても一切ログアウトさせない仕組みを作った。',
