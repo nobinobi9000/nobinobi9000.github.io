@@ -85,7 +85,7 @@ Tailwindに登録していないためインラインで指定する。
 | `/tax-simulator` | `app/tax-simulator/page.tsx` | アプリ詳細（実アプリは `/tax-simulator/`） |
 | `/stock-screener` | `app/stock-screener/page.tsx` | アプリ詳細（`/japan-stock-screener`・`/japan-stock-screener.html` は308でここへ。実アプリは screener.nobi-labo.com） |
 | `/kabu-signal` | `app/kabu-signal/page.tsx` | **非公開中**（307で `/kabu-note` へ転送。一覧・sitemapからも除外。再公開時は全面書き換え。`_hub/TODO.md` #27） |
-| `/legalgen` | `app/legalgen/page.tsx` | アプリ詳細 |
+| `/legalgen` | — | 終了（2026-12-13）。`next.config.ts` で `/apps` へ308 |
 
 ### 既存URLの維持（変更禁止）
 
