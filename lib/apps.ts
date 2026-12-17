@@ -7,6 +7,7 @@ export type App = {
   tags: string[]
   ctaUrl: string | null   // null = 準備中
   ctaLabel?: string       // デフォルト: 今すぐ使う →
+  noCta?: boolean         // 配布予定なし（ボタンも「準備中」も出さない）
   detailUrl: string
   category: AppCategory
   screenshot?: string
@@ -184,6 +185,19 @@ export const APPS: App[] = [
     detailUrl: '/task-manager',
     category: 'Work',
     screenshot: '/screenshots/taskmanager_top.png',
+    tint: '#F5F1FC',
+    catColor: '#6D28D9',
+  },
+  {
+    name: 'Day Planner',
+    desc: '溜まったToDoから今日の分を時間割に自動で並べる、個人用の1日の計画ツール。配布はしていません。',
+    story: '重要×緊急の4分類だけでは急ぎの仕事ばかりになり、毎朝順番を考えるのが負担だった。',
+    tags: ['個人用', '非公開', '外部通信なし', 'ブラウザ内保存'],
+    ctaUrl: null,
+    noCta: true,
+    detailUrl: '/day-planner',
+    category: 'Work',
+    screenshot: '/screenshots/day-planner/today.png',
     tint: '#F5F1FC',
     catColor: '#6D28D9',
   },

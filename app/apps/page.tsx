@@ -105,7 +105,7 @@ export default function AppsPage() {
                     >
                       {app.ctaLabel ?? '今すぐ使う →'}
                     </a>
-                  ) : (
+                  ) : app.noCta ? null : (
                     <span className="whitespace-nowrap text-[13px] font-bold text-[#CCCCCC] bg-[#F7F7F7] px-4 py-2 rounded-lg cursor-not-allowed">
                       準備中
                     </span>
