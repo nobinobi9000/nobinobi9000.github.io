@@ -33,6 +33,8 @@ const config: NextConfig = {
       { source: '/kabu-signal', destination: '/kabu-note', permanent: false },
       // 法律書類ジェネレーター（legalgen）は終了。アプリ一覧へ
       { source: '/legalgen', destination: '/apps', permanent: true },
+      // QUESTLOG は終了。アプリ一覧へ
+      { source: '/questlog', destination: '/apps', permanent: true },
       // サービスURL（スラッシュあり・サブパス）→ screener.nobi-labo.com
       { source: '/japan-stock-screener/', destination: 'https://screener.nobi-labo.com', permanent: false },
       { source: '/japan-stock-screener/:path+', destination: 'https://screener.nobi-labo.com/:path+', permanent: false },

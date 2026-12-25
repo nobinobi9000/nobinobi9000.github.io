@@ -35,18 +35,6 @@ export const APPS: App[] = [
     catColor: '#2563EB',
   },
   {
-    name: 'QUESTLOG',
-    desc: '積みゲーを冒険の地図として管理。Backlog→Playing→Cleared でプレイ状況を記録。',
-    story: '積みゲーが増えすぎて、罪悪感ばかりが積み上がっていた。罪悪感ではなく「まだ見ぬ冒険」として楽しく管理できるアプリが欲しかった。',
-    tags: ['無料', 'Push通知', 'ゲーム管理'],
-    ctaUrl: 'https://gamelog.nobi-labo.com',
-    detailUrl: '/questlog',
-    category: 'Life',
-    screenshot: '/screenshots/questlog/Top.png',
-    tint: '#F0F5FF',
-    catColor: '#2563EB',
-  },
-  {
     name: '私のゲーム年表',
     desc: '1歳につき1本、その年の思い出のベスト1を登録してゲーム年表を完成。年代ごとの画像を保存・シェア。',
     tags: ['無料', '登録不要', '画像シェア'],
@@ -232,5 +220,13 @@ export const ENDED_SERVICES: EndedService[] = [
   {
     name: 'bizproof',
     desc: '日本語のビジネス文書を、敬語・文法・トーンの面からAIが校正するWebサービス。APIとブログ埋め込み用のウィジェットも備えています。',
+  },
+  {
+    name: 'QUESTLOG',
+    desc: '積みゲーを冒険の地図として管理し、プレイ状況を記録するWebアプリ。',
+  },
+  {
+    name: 'RetroLib',
+    desc: 'レトロゲームソフトのコレクションを管理するWebアプリ。',
   },
 ]

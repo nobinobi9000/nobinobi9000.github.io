@@ -67,9 +67,8 @@ export async function GET(request: NextRequest) {
     return NextResponse.json({ error: '認証エラー' }, { status: 401 })
   }
 
-  const [comicUsers, questlogUsers, kabuNoteUsers, blogStats] = await Promise.all([
+  const [comicUsers, kabuNoteUsers, blogStats] = await Promise.all([
     getUserCount(process.env.COMIC_CHECKER_SUPABASE_URL, process.env.COMIC_CHECKER_SERVICE_ROLE_KEY),
-    getUserCount(process.env.QUESTLOG_SUPABASE_URL, process.env.QUESTLOG_SERVICE_ROLE_KEY),
     getUserCount(process.env.KABU_NOTE_SUPABASE_URL, process.env.KABU_NOTE_SERVICE_ROLE_KEY),
     getBlogStats(),
   ])
@@ -84,15 +83,6 @@ export async function GET(request: NextRequest) {
         appUrl: 'https://comic.nobi-labo.com',
         supabaseUrl: 'https://supabase.com/dashboard/project/jrblstmpnkudjcbkytxm',
         vercelUrl: 'https://vercel.com/nonobinoi9000s-projects/comic-checker',
-      },
-      {
-        id: 'questlog',
-        name: 'QUESTLOG',
-        emoji: '🗺️',
-        users: questlogUsers,
-        appUrl: 'https://gamelog.nobi-labo.com',
-        supabaseUrl: 'https://supabase.com/dashboard/project/czrgdosmlwepuydsqqdy',
-        vercelUrl: 'https://vercel.com/nonobinoi9000s-projects/questlog',
       },
       {
         id: 'kabu-note',

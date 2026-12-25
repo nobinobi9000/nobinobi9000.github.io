@@ -75,7 +75,7 @@ Tailwindに登録していないためインラインで指定する。
 | `/privacy` | `app/privacy/page.tsx` | プライバシーポリシー |
 | `/blog/[id]` | `app/blog/[id]/page.tsx` | Notion ブログ記事詳細 |
 | `/comic-checker` | `app/comic-checker/page.tsx` | アプリ詳細 |
-| `/questlog` | `app/questlog/page.tsx` | アプリ詳細 |
+| `/questlog` | — | 終了（2026-12-25）。`next.config.ts` で `/apps` へ308 |
 | `/game-timeline` | `app/game-timeline/page.tsx` | アプリ詳細（実アプリは game-timeline.nobi-labo.com。掲載画像はパッケージ仮表示で撮影） |
 | `/mebae` | `app/mebae/page.tsx` | アプリ詳細 |
 | `/sorosoro` | `app/sorosoro/page.tsx` | アプリ詳細 |
