@@ -3,12 +3,15 @@
 //   node scripts/sync-picks.mjs            差分を表示するだけ(ファイルは変えない)
 //   node scripts/sync-picks.mjs --apply    差分を表示して書き込む
 //   --from <file>   管理ツールの代わりに保存済みの JSON を読む
+//   --no-articles   記事リンクを調べ直さず、今の内容を引き継ぐ
 //   --print         変換結果の JSON を標準出力に出す
 //
 // 管理ツールは読み取るだけで、書き換えない。
+// 記事リンクは、管理ツールの「記事URL」があればそれを使い、なければ note から選ぶ。
 import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { findArticles } from './note-articles.mjs'
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..')
 const OUTPUT_PATH = path.join(ROOT, 'lib', 'affiliate-products.json')
@@ -120,6 +123,27 @@ const { products, skipped, unknownCategories } = convert(await load())
 if (products.length === 0) fail('商品が0件になるため中止します')
 
 const current = fs.existsSync(OUTPUT_PATH) ? JSON.parse(fs.readFileSync(OUTPUT_PATH, 'utf-8')) : []
+
+// note に接続できないときに、既存の記事リンクが消えないようにする
+function keepArticles() {
+  const previous = new Map(current.map(p => [p.id, p.articleUrl]))
+  for (const p of products) p.articleUrl ||= previous.get(p.id) || ''
+}
+
+if (args.includes('--no-articles')) {
+  keepArticles()
+} else {
+  console.error('note の記事を確認しています(数分かかることがあります)...')
+  try {
+    const { byId, waiting } = await findArticles(products.filter(p => !p.articleUrl), ROOT)
+    for (const p of products) p.articleUrl ||= byId.get(p.id) || ''
+    if (waiting.length) console.error(`旧タグが残るため飛ばした記事: ${waiting.length}件\n  ${waiting.join('\n  ')}`)
+  } catch (error) {
+    console.error(`記事を確認できませんでした(今の記事リンクを引き継ぎます): ${error.message}`)
+    keepArticles()
+  }
+}
+console.error(`記事リンクあり: ${products.filter(p => p.articleUrl).length}件`)
 const count = showDiff(current, products)
 if (skipped.length) console.error(`除外: ${skipped.length}件\n  ${skipped.join('\n  ')}`)
 if (unknownCategories.size) console.error(`対応表にないカテゴリ(「その他」になります): ${[...unknownCategories].join(', ')}`)
