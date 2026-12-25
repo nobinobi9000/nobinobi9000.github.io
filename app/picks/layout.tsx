@@ -13,6 +13,7 @@ export default function PicksLayout({ children }: { children: React.ReactNode })
       <header className={styles.header}>
         <span className={styles.brand}>NOBI PICKS</span>
         <h1>note で紹介した道具とマンガ</h1>
+        <p className={styles.pr}>本ページは広告（PR）を含みます</p>
         <p>ジャンルを選ぶと、その場で一覧が切り替わります。</p>
       </header>
 
