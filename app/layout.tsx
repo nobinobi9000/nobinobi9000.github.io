@@ -3,6 +3,7 @@ import { Noto_Sans_JP } from 'next/font/google'
 import { Analytics } from '@vercel/analytics/react'
 import Nav from '@/components/Nav'
 import Footer from '@/components/Footer'
+import AdSense from '@/components/AdSense'
 import './globals.css'
 
 const notoSansJP = Noto_Sans_JP({
@@ -28,11 +29,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="ja" className={notoSansJP.variable}>
       <head>
         <link rel="manifest" href="/manifest.json" />
-        <script
-          async
-          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3281505059279597"
-          crossOrigin="anonymous"
-        />
+        <AdSense />
       </head>
       <body className="min-h-screen bg-white text-ink">
         <Nav />

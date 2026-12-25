@@ -19,6 +19,9 @@ export default function Nav() {
     setMenuOpen(false)
   }, [pathname])
 
+  // /picks は独立ページなので共通ナビを出さない
+  if (pathname === '/picks' || pathname.startsWith('/picks/')) return null
+
   return (
     <header className="sticky top-0 z-50 bg-white/85 backdrop-saturate-[180%] backdrop-blur-[12px] border-b border-[#EBEBEB]">
       <nav className="max-w-[1200px] mx-auto px-6 h-[68px] flex items-center justify-between gap-6">

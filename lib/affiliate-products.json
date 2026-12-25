@@ -777,19 +777,6 @@
     "amazonUrl": "https://link.amazon/B0j38URNG"
   },
   {
-    "id": "mtnrrmhjrylwn",
-    "category": "manga",
-    "tags": [
-      "マンガ"
-    ],
-    "name": "異世界ウォーキング(1)",
-    "comment": "",
-    "articleUrl": "",
-    "imageUrl": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T3/images/I/71z2QBTuhiL._SL1430_.jpg",
-    "addedAt": "2026-09-05",
-    "amazonUrl": "異世界ウォーキング(1)"
-  },
-  {
     "id": "mtnruyvbuaned",
     "category": "manga",
     "tags": [
@@ -1105,7 +1092,7 @@
   },
   {
     "id": "muwqjeqmqlkn8",
-    "category": "uncategorized",
+    "category": "food",
     "tags": [
       "飲料"
     ],
@@ -1118,7 +1105,7 @@
   },
   {
     "id": "muwqltzfrc00k",
-    "category": "uncategorized",
+    "category": "food",
     "tags": [
       "食品"
     ],
@@ -1131,7 +1118,7 @@
   },
   {
     "id": "muwqnqn9vmlts",
-    "category": "uncategorized",
+    "category": "food",
     "tags": [
       "飲料"
     ],
@@ -1157,7 +1144,7 @@
   },
   {
     "id": "muwqsntqh1j7k",
-    "category": "uncategorized",
+    "category": "pc",
     "tags": [
       "タブレット"
     ],
@@ -1170,7 +1157,7 @@
   },
   {
     "id": "muwqv9iqbsip4",
-    "category": "uncategorized",
+    "category": "food",
     "tags": [
       "飲料"
     ],
@@ -1183,7 +1170,7 @@
   },
   {
     "id": "muwqxhcwodnk7",
-    "category": "uncategorized",
+    "category": "food",
     "tags": [
       "飲料"
     ],
@@ -1193,5 +1180,411 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51hwXLaE-8L._AC_SX679_PIbundle-24,TopRight,0,0_SH20_.jpg",
     "addedAt": "2026-10-06",
     "amazonUrl": "https://link.amazon/B05S3lZgJ"
+  },
+  {
+    "id": "mv9ckk5gt4073",
+    "category": "manga",
+    "tags": [
+      "マンガ"
+    ],
+    "name": "チハヤリスタート！",
+    "comment": "",
+    "articleUrl": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/81E96sGZrHL._SL1500_.jpg",
+    "addedAt": "2026-10-15",
+    "amazonUrl": "https://link.amazon/B09LaQlrm"
+  },
+  {
+    "id": "mv9cp9c07mgd9",
+    "category": "manga",
+    "tags": [
+      "マンガ"
+    ],
+    "name": "ふたりバス",
+    "comment": "",
+    "articleUrl": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71wOdslFUcL._SL1500_.jpg",
+    "addedAt": "2026-10-15",
+    "amazonUrl": "https://link.amazon/B0e3hgjT0"
+  },
+  {
+    "id": "mv9cqx1eg0og1",
+    "category": "manga",
+    "tags": [
+      "マンガ"
+    ],
+    "name": "となりの席のヤツがそういう目で見てくる",
+    "comment": "",
+    "articleUrl": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71MnpoZ6amL._SL1000_.jpg",
+    "addedAt": "2026-10-15",
+    "amazonUrl": "https://link.amazon/B06LqqRsC"
+  },
+  {
+    "id": "mvb7igmdn3pt9",
+    "category": "gadget",
+    "tags": [
+      "ガジェット"
+    ],
+    "name": "Anker Nano USB-C ハブ",
+    "comment": "",
+    "articleUrl": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71wl-YXNAlL._AC_SL1500_.jpg",
+    "addedAt": "2026-10-16",
+    "amazonUrl": "https://link.amazon/B08ksX6hG"
+  },
+  {
+    "id": "mvsrawrp2v58i",
+    "category": "manga",
+    "tags": [
+      "マンガ"
+    ],
+    "name": "目覚めたら最強装備と宇宙船持ちだったので、一戸建て目指して傭兵として自由に生きたい",
+    "comment": "",
+    "articleUrl": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/919xYPGercL._SL1500_.jpg",
+    "addedAt": "2026-10-28",
+    "amazonUrl": "https://link.amazon/B09qATp5X"
+  },
+  {
+    "id": "mvzc2nu5oppvh",
+    "category": "gadget",
+    "tags": [
+      "セキュリティ",
+      "ガジェット"
+    ],
+    "name": "Yubico セキュリティキー C NFC",
+    "comment": "",
+    "articleUrl": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/512I0WsO10L._AC_SL1500_.jpg",
+    "addedAt": "2026-11-02",
+    "amazonUrl": "https://link.amazon/B04av6PvA"
+  },
+  {
+    "id": "mvzc5kklg548l",
+    "category": "gadget",
+    "tags": [
+      "セキュリティ",
+      "ガジェット"
+    ],
+    "name": "Yubico セキュリティキー YubiKey 5C NFC",
+    "comment": "",
+    "articleUrl": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/512I0WsO10L._AC_SL1500_.jpg",
+    "addedAt": "2026-11-02",
+    "amazonUrl": "https://link.amazon/B0amo4ouo"
+  },
+  {
+    "id": "mvzcflcdm4mxp",
+    "category": "gadget",
+    "tags": [
+      "ガジェット"
+    ],
+    "name": "Elgato Wave Go",
+    "comment": "",
+    "articleUrl": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51maH7JmgXL._AC_SL1500_.jpg",
+    "addedAt": "2026-11-02",
+    "amazonUrl": "https://link.amazon/B06552oxm"
+  },
+  {
+    "id": "mw62kbvou0ia6",
+    "category": "manga",
+    "tags": [
+      "マンガ"
+    ],
+    "name": "追放された元雑用係、規格外の技術で「最高の修繕師」と呼ばれるようになりました～SSSランクパーティーや王族からの依頼が止まりません～",
+    "comment": "",
+    "articleUrl": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/81AXHYfFZXL._SL1500_.jpg",
+    "addedAt": "2026-11-07",
+    "amazonUrl": "https://link.amazon/B0bDg1SPQ"
+  },
+  {
+    "id": "mw638q9jwqf2d",
+    "category": "manga",
+    "tags": [
+      "マンガ"
+    ],
+    "name": "勇者パーティを追い出された器用貧乏 ~パーティ事情で付与術士をやっていた剣士、万能へと至る~",
+    "comment": "",
+    "articleUrl": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/714xcIgEhtL._SL1431_.jpg",
+    "addedAt": "2026-11-07",
+    "amazonUrl": "https://link.amazon/B0dvxkUsl"
+  },
+  {
+    "id": "mw63o1w8yoe89",
+    "category": "manga",
+    "tags": [
+      "マンガ"
+    ],
+    "name": "最弱テイマーはゴミ拾いの旅を始めました。",
+    "comment": "",
+    "articleUrl": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/91hxzEaePUL._SL1500_.jpg",
+    "addedAt": "2026-11-07",
+    "amazonUrl": "https://link.amazon/B09knAgsy"
+  },
+  {
+    "id": "mw646mmw21mse",
+    "category": "manga",
+    "tags": [
+      "マンガ"
+    ],
+    "name": "異世界居酒屋「のぶ」",
+    "comment": "",
+    "articleUrl": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71E4wcyTFYL._SL1500_.jpg",
+    "addedAt": "2026-11-07",
+    "amazonUrl": "https://link.amazon/B08UnqtHu"
+  },
+  {
+    "id": "mwdm6x3b0m1lf",
+    "category": "manga",
+    "tags": [
+      "マンガ"
+    ],
+    "name": "素材採取家の異世界旅行記",
+    "comment": "",
+    "articleUrl": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/916OJXkJ2QL._SL1500_.jpg",
+    "addedAt": "2026-11-12",
+    "amazonUrl": "https://link.amazon/B0073jhnp"
+  },
+  {
+    "id": "mwdmh4gqea4jl",
+    "category": "manga",
+    "tags": [
+      "マンガ"
+    ],
+    "name": "ニセモノの錬金術師",
+    "comment": "",
+    "articleUrl": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/810HfYUaXJL._SL1500_.jpg",
+    "addedAt": "2026-11-12",
+    "amazonUrl": "https://link.amazon/B04GMlWnF"
+  },
+  {
+    "id": "mwdmr6g80igel",
+    "category": "manga",
+    "tags": [
+      "マンガ"
+    ],
+    "name": "異世界でも鍵屋さん",
+    "comment": "",
+    "articleUrl": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71RWV8yjoLS._SL1280_.jpg",
+    "addedAt": "2026-11-12",
+    "amazonUrl": "https://link.amazon/B02RgyPym"
+  },
+  {
+    "id": "mwdnd3yzbm795",
+    "category": "manga",
+    "tags": [
+      "マンガ"
+    ],
+    "name": "クラスのぼっちギャルをお持ち帰りして清楚系美人にしてやった話",
+    "comment": "",
+    "articleUrl": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/81j5ePbmYlL._SL1448_.jpg",
+    "addedAt": "2026-11-12",
+    "amazonUrl": "https://link.amazon/B0f8Vs9sD"
+  },
+  {
+    "id": "mwp6gxlx1dcfw",
+    "category": "gadget",
+    "tags": [
+      "ガジェット"
+    ],
+    "name": "サンワサプライ 静音ワイヤレスブルーLED コンボマウス（5ボタン)",
+    "comment": "",
+    "articleUrl": "",
+    "imageUrl": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71bObelCvAL._AC_SL1500_.jpg",
+    "addedAt": "2026-11-20",
+    "amazonUrl": "https://link.amazon/B09Gtl2DN"
+  },
+  {
+    "id": "mwrzka2ay8fer",
+    "category": "gadget",
+    "tags": [
+      "ガジェット"
+    ],
+    "name": "Anker Power Bank (25000mAh, Built-In & 巻取り式USB-Cケーブル) ブラック",
+    "comment": "",
+    "articleUrl": "",
+    "imageUrl": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61QMal+b+SL._AC_SL1500_.jpg",
+    "addedAt": "2026-11-22",
+    "amazonUrl": "https://link.amazon/B09EiZUIx"
+  },
+  {
+    "id": "mwrznobfnpukr",
+    "category": "home",
+    "tags": [
+      "生活用品"
+    ],
+    "name": "曙産業 こめコレ！いち押し米とぎボウル グレー 2.6L",
+    "comment": "",
+    "articleUrl": "",
+    "imageUrl": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/51xVOT8VFZL._AC_SL1500_.jpg",
+    "addedAt": "2026-11-22",
+    "amazonUrl": "https://link.amazon/B070MSIMj"
+  },
+  {
+    "id": "mwx7b02fdzcsw",
+    "category": "home",
+    "tags": [
+      "生活用品"
+    ],
+    "name": "パネルヒーター 北国のこたつ",
+    "comment": "",
+    "articleUrl": "",
+    "imageUrl": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81nzXXEKO2L._AC_SL1500_.jpg",
+    "addedAt": "2026-11-26",
+    "amazonUrl": "https://link.amazon/B0eu7yNzK"
+  },
+  {
+    "id": "mx3fj6msa8o0u",
+    "category": "gadget",
+    "tags": [
+      "ガジェット"
+    ],
+    "name": "サンワダイレクト プログラマブルキーボード 12キー メカニカル 青軸 有線 マクロ 左手デバイス カスタマイズ ゲーミング 400-SKB085",
+    "comment": "",
+    "articleUrl": "",
+    "imageUrl": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71tflXenS1L._AC_SL1280_.jpg",
+    "addedAt": "2026-11-30",
+    "amazonUrl": "https://link.amazon/B0aC6hkmN"
+  },
+  {
+    "id": "mxj67upx20xll",
+    "category": "gadget",
+    "tags": [
+      "ガジェット",
+      "ゲーム"
+    ],
+    "name": "PlayStation Portal プレーヤー ミッドナイト ブラック 日本語専用",
+    "comment": "",
+    "articleUrl": "",
+    "imageUrl": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61lMj5OBvRL._AC_SL1500_.jpg",
+    "addedAt": "2026-12-11",
+    "amazonUrl": "https://link.amazon/B0d2L2FzO"
+  },
+  {
+    "id": "mxkkce9sse857",
+    "category": "manga",
+    "tags": [
+      "マンガ"
+    ],
+    "name": "伍と碁",
+    "comment": "",
+    "articleUrl": "",
+    "imageUrl": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81S7Dwvvz5L._SL1500_.jpg",
+    "addedAt": "2026-12-12",
+    "amazonUrl": "https://link.amazon/B07WqI4oy"
+  },
+  {
+    "id": "mxklfs5g0m04e",
+    "category": "manga",
+    "tags": [
+      "マンガ"
+    ],
+    "name": "異世界グルメで成り上がり無双~山に追放されたので、のんびりキャンプを楽しんでいたらいつの間にか強くなっていて、王侯貴族や実力者たちが俺を放っておいてくれません。一方、俺を追放した貴族たちは破滅が始まる~",
+    "comment": "",
+    "articleUrl": "",
+    "imageUrl": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71YBKB4u3HL._SL1433_.jpg",
+    "addedAt": "2026-12-12",
+    "amazonUrl": "https://link.amazon/B0irRlall"
+  },
+  {
+    "id": "mxkm2o8m04443",
+    "category": "manga",
+    "tags": [
+      "マンガ"
+    ],
+    "name": "ボートガール!",
+    "comment": "",
+    "articleUrl": "",
+    "imageUrl": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81dLuKWRG+L._SL1500_.jpg",
+    "addedAt": "2026-12-12",
+    "amazonUrl": "https://link.amazon/B0huPinaS"
+  },
+  {
+    "id": "mxkn6ei6wlbo3",
+    "category": "manga",
+    "tags": [
+      "マンガ"
+    ],
+    "name": "モンキーターン",
+    "comment": "",
+    "articleUrl": "",
+    "imageUrl": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81L6FzU8zEL._SL1200_.jpg",
+    "addedAt": "2026-12-12",
+    "amazonUrl": "https://link.amazon/B0c2idsTU"
+  },
+  {
+    "id": "mxn96gv3audbn",
+    "category": "manga",
+    "tags": [
+      "マンガ"
+    ],
+    "name": "魔術ギルド総帥~生まれ変わって今更やり直す2度目の学院生活~",
+    "comment": "",
+    "articleUrl": "",
+    "imageUrl": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71gDS3tgHWL._SL1428_.jpg",
+    "addedAt": "2026-12-14",
+    "amazonUrl": "https://link.amazon/B09KTccee"
+  },
+  {
+    "id": "mxn9tgn8y74d6",
+    "category": "manga",
+    "tags": [
+      "マンガ"
+    ],
+    "name": "ハナバス 苔石花江のバスケ論",
+    "comment": "",
+    "articleUrl": "",
+    "imageUrl": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71AJMhzJiBL._SL1429_.jpg",
+    "addedAt": "2026-12-14",
+    "amazonUrl": "https://link.amazon/B07EEpBQn"
+  },
+  {
+    "id": "mxt6g4sxfgmps",
+    "category": "gadget",
+    "tags": [
+      "ヘッドホン"
+    ],
+    "name": "nwm ONE",
+    "comment": "",
+    "articleUrl": "",
+    "imageUrl": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/51cw-ahptsL._AC_SL1500_.jpg",
+    "addedAt": "2026-12-18",
+    "amazonUrl": "https://link.amazon/B0cp4e3vW"
+  },
+  {
+    "id": "mxt7w9f1qwbwn",
+    "category": "manga",
+    "tags": [
+      "マンガ"
+    ],
+    "name": "異世界クラフトぐらし~自由気ままな生産職のほのぼのスローライフ~",
+    "comment": "",
+    "articleUrl": "",
+    "imageUrl": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/815sPx3SYJL._SL1500_.jpg",
+    "addedAt": "2026-12-18",
+    "amazonUrl": "https://link.amazon/B07BHiBw6"
+  },
+  {
+    "id": "mxujnbi6mc4se",
+    "category": "game",
+    "tags": [
+      "ゲーム"
+    ],
+    "name": "レトロコンボYELLOW",
+    "comment": "",
+    "articleUrl": "",
+    "imageUrl": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/51+32RgeTfL._AC_SL1000_.jpg",
+    "addedAt": "2026-12-19",
+    "amazonUrl": "https://link.amazon/B07gq51dR"
   }
 ]

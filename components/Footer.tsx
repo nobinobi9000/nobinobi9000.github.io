@@ -1,6 +1,12 @@
+'use client'
 import Link from 'next/link'
+import { usePathname } from 'next/navigation'
 
 export default function Footer() {
+  const pathname = usePathname()
+  // /picks は専用のフッターを持つ
+  if (pathname === '/picks' || pathname.startsWith('/picks/')) return null
+
   return (
     <footer className="border-t border-[#EBEBEB] mt-8">
       <div className="max-w-[1200px] mx-auto px-6 py-10 flex items-center justify-between gap-6 flex-wrap">
