@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import ProductCard from '@/components/ProductCard'
+import Shuffled from './Shuffled'
 import styles from './picks.module.css'
 import { getAllProducts, getGenres } from '@/lib/affiliate-products'
 
@@ -11,8 +12,8 @@ export const metadata: Metadata = {
 }
 
 export default function PicksPage() {
-  // メモか「優先」のある商品を最大7件（並び順は getAllProducts のとおり）
-  const featured = getAllProducts().filter(p => p.featured || p.comment).slice(0, 7)
+  // 上の枠はメモか「優先」のある商品から7件。開くたびに選び直す
+  const featured = getAllProducts().filter(p => p.featured || p.comment)
   const genres = getGenres().filter(g => g.category !== 'uncategorized')
 
   return (
@@ -22,9 +23,9 @@ export default function PicksPage() {
           <h2>
             使ってみて、よかったもの<small>ひとことメモつき</small>
           </h2>
-          <div className={`${styles.grid} ${styles.bento}`}>
+          <Shuffled className={`${styles.grid} ${styles.bento}`} limit={7} pinned={featured.filter(p => p.featured).length}>
             {featured.map(p => <ProductCard key={p.id} product={p} />)}
-          </div>
+          </Shuffled>
         </section>
       )}
 
@@ -34,9 +35,9 @@ export default function PicksPage() {
             {g.label}
             <Link className={styles.more} href={`/picks/${g.slug}`}>{g.products.length}件すべて →</Link>
           </h2>
-          <div className={styles.grid}>
-            {g.products.slice(0, 4).map(p => <ProductCard key={p.id} product={p} />)}
-          </div>
+          <Shuffled className={styles.grid} limit={4}>
+            {g.products.map(p => <ProductCard key={p.id} product={p} />)}
+          </Shuffled>
         </section>
       ))}
     </>

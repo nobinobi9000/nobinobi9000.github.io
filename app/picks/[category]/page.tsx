@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import ProductCard from '@/components/ProductCard'
+import Shuffled from '../Shuffled'
 import styles from '../picks.module.css'
 import { getGenres } from '@/lib/affiliate-products'
 
@@ -34,9 +35,9 @@ export default async function PicksCategoryPage({ params }: Props) {
       <h2>
         {genre.label}<small>{genre.products.length}件</small>
       </h2>
-      <div className={styles.grid}>
+      <Shuffled key={genre.slug} className={styles.grid}>
         {genre.products.map(p => <ProductCard key={p.id} product={p} />)}
-      </div>
+      </Shuffled>
     </section>
   )
 }

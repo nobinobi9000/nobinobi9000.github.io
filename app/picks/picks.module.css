@@ -43,6 +43,10 @@
 .card:hover .button { background:#1D4ED8; }
 .article { display:flex; align-items:center; justify-content:center; min-height:44px; font-size:12.5px; color:var(--main); text-decoration:underline; }
 
+/* 並べ替えが済むまで隠す。JavaScript が動かない場合も1.5秒後には表示する */
+.waiting { opacity:0; animation:reveal 0s 1.5s forwards; }
+@keyframes reveal { to { opacity:1; } }
+
 /* 1件目を大きく、2・3件目を横長にする */
 .bento { grid-auto-flow:dense; }
 .bento .card:nth-child(1) { grid-column:span 2; grid-row:span 2; }
